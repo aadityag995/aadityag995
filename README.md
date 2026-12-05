@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi there, I'm Aaditya Gupta 👋
 
-<!--
-**aadityag995/aadityag995** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a first-semester B.Tech Computer Science and Engineering student at K.R. Mangalam University, graduating in 2030. I'm building my programming foundations and exploring Data Science.
 
-Here are some ideas to get you started:
+## Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Skill | Level |
+|---|---|
+| HTML | Beginner |
+| CSS | Beginner |
+| JavaScript | Beginner |
+| Python | Beginner |
+| Linux, Bash, Git, and GitHub | Beginner |
+
+## Projects
+
+- [DeveloperPortfolio](https://github.com/aadityag995/DeveloperPortfolio) — My capstone portfolio with Linux documentation, Bash scripts, and REST API examples.
